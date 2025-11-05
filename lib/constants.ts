@@ -1,0 +1,51 @@
+export const events = [
+  {
+    title: "React Conf 2024",
+    image: "/images/event1.png",
+    slug: "react-conf-2024",
+    location: "San Francisco, CA",
+    date: "2024-12-15",
+    time: "9:00 AM - 6:00 PM",
+  },
+  {
+    title: "Next.js Summit",
+    image: "/images/event2.png",
+    slug: "nextjs-summit",
+    location: "Austin, TX",
+    date: "2024-11-20",
+    time: "10:00 AM - 5:00 PM",
+  },
+  {
+    title: "DevOps World Conference",
+    image: "/images/event3.png",
+    slug: "devops-world",
+    location: "Seattle, WA",
+    date: "2024-10-28",
+    time: "8:00 AM - 7:00 PM",
+  },
+  {
+    title: "AI & Machine Learning Expo",
+    image: "/images/event4.png",
+    slug: "ai-ml-expo",
+    location: "New York, NY",
+    date: "2024-11-10",
+    time: "9:30 AM - 6:00 PM",
+  },
+  {
+    title: "Web3 Developers Hackathon",
+    image: "/images/event5.png",
+    slug: "web3-hackathon",
+    location: "Los Angeles, CA",
+    date: "2024-12-05",
+    time: "All Day Event",
+  },
+  {
+    title: "TypeScript Conference",
+    image: "/images/event6.png",
+    slug: "typescript-conf",
+    location: "Boston, MA",
+    date: "2024-11-30",
+    time: "9:00 AM - 5:30 PM",
+  },
+];
+
